@@ -2,9 +2,9 @@
 
 Лина рисует море для бабушки. Тим тоже хочет попробовать. Одно неловкое движение кистью, и посреди открытки расплывается синяя клякса.
 
-![Лина и Тим с кисточками за столом](assets/cover.jpg)
+[![Лина и Тим с кисточками за столом](assets/cover.jpg)](https://youtu.be/izv2RoRRwSI)
 
-[Как ожила открытка, 24 секунды](https://github.com/kiku-jw/another-one/releases/latest/download/Behind-the-scenes.mp4) · [Сцена Blender](https://github.com/kiku-jw/another-one/releases/latest/download/Another-One.blend) · [Русские субтитры](subtitles/Another-One.ru.srt)
+**[Смотреть на YouTube, 44 секунды](https://youtu.be/izv2RoRRwSI)** · [Как ожила открытка, 24 секунды](https://github.com/kiku-jw/another-one/releases/latest/download/Behind-the-scenes.mp4) · [Сцена Blender](https://github.com/kiku-jw/another-one/releases/latest/download/Another-One.blend) · [Русские субтитры](subtitles/Another-One.ru.srt)
 
 ## Посмотреть, как это сделано
 
@@ -22,4 +22,4 @@
 
 [Собрать фильм или заменить голоса](BUILD.md) · [Музыка, голоса и условия использования](CREDITS.md)
 
-В конце 44-секундного мультфильма на экране появляется начало стиха [Эфесянам 4:32](https://wol.jw.org/ru/wol/dx/r2/lp-u/1001100049/29420) в переводе «Новый мир». Это независимая некоммерческая работа.
+В финале на экране появляется начало стиха [Эфесянам 4:32](https://wol.jw.org/ru/wol/dx/r2/lp-u/1001100049/29420) в переводе «Новый мир». Это независимая некоммерческая работа.
