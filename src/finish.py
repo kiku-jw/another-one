@@ -82,7 +82,7 @@ def conform(proof=False,raw=False,folder=None):
     '-pix_fmt','yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-color_range','tv',
     '-c:a','aac','-b:a','320k','-ar','48000','-ac','2','-c:s','mov_text','-disposition:s:0','0',
     '-metadata:s:a:0','language=rus','-metadata:s:s:0','language=rus','-metadata:s:s:0','handler_name=Русские субтитры',
-    '-metadata','title=Ещё одну?','-metadata','comment=Лина, Тим и открытка для бабушки. Независимый короткометражный мультфильм.',
+    '-metadata','title=Ещё одну?','-metadata','comment=Лина, Тим и открытка для бабушки. В финале — отрывок из Эфесянам 4:32, Библия. Перевод «Новый мир».',
     '-movflags','+faststart','-t','44.0',out]
  run(args)
  optional_captions(out)

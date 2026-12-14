@@ -69,19 +69,21 @@ export const Wash:React.FC<{progress:number}> = ({progress})=>{
  },[progress]);
  return <canvas ref={c} width={W} height={H} style={{position:'absolute',top:0,left:0}}/>;
 };
-const LINES=['Иногда','«Ещё одну?»','значит «Я тебя','простила».'];
-export const Verse:React.FC=()=>{
+export const Verse: React.FC<{lines?: string[]}> = ({lines = []}) => {
+ if (!Array.isArray(lines) || lines.length > 4 || lines.some(l => typeof l !== 'string')) {
+  throw new Error('The end card accepts up to four lines of text.');
+ }
  const f=useCurrentFrame();
  const show=smooth(f,9,40);
  const ref=smooth(f,36,48);
  return <AbsoluteFill style={{color:'#fff8e7'}}>
   <Wash progress={show}/>
-  <div style={{position:'absolute',left:92,top:274,width:688,fontFamily:'Nunito',fontSize:76,lineHeight:'88px',fontWeight:740}}>
-   {LINES.map((l,j)=>{
+  <div style={{position:'absolute',left:92,top:lines.length ? 290 : 412,width:688,fontFamily:'Nunito',fontSize:69,lineHeight:'83px',fontWeight:735}}>
+   {lines.map((l,j)=>{
      const z = smooth(f,28+j,39+j);
-     return <div key={l} style={{whiteSpace:'nowrap',marginLeft:j===1?-26:0,opacity:z,transform:'translateY('+(1-z)*12+'px)'}}>{l}</div>
+     return <div key={l} style={{whiteSpace:'nowrap',marginLeft:j===0?-26:0,opacity:z,transform:'translateY('+(1-z)*12+'px)'}}>{l}</div>
    })}
-   <div style={{opacity:ref,marginTop:38,fontSize:63,fontWeight:640,color:'#ffdb86',fontFamily:'Caveat',transform:'translateY('+(1-ref)*6+'px)'}}>Эфесянам 4:32</div>
+   <div style={{opacity:ref,marginTop:38,fontSize:lines.length ? 63 : 86,fontWeight:640,color:'#ffdb86',fontFamily:'Caveat',transform:'translateY('+(1-ref)*6+'px)'}}>Эфесянам 4:32</div>
   </div>
  </AbsoluteFill>
 };

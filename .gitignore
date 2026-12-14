@@ -20,3 +20,4 @@ __pycache__/
 *.blend
 *.blend[0-9]*
 *.mp4
+/titles/verse.local.json
