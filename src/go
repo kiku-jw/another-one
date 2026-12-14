@@ -1,0 +1,10 @@
+#!/bin/zsh
+cd "${0:a:h:h}"
+mkdir -p work
+export PYTHONDONTWRITEBYTECODE=1
+script="${1:-film}"
+if (( $# )); then shift; fi
+/Applications/Blender.app/Contents/MacOS/Blender -b --factory-startup -t 6 --python-exit-code 1 --python "src/$script.py" -- "$@" > "work/$script.log" 2>&1
+ret=$?
+tail -20 "work/$script.log"
+exit $ret

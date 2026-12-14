@@ -1,0 +1,8 @@
+#!/bin/zsh
+set -eu
+cd "${0:a:h:h}"
+mkdir -p work
+export PYTHONDONTWRITEBYTECODE=1
+if (( $#==0 ));then set -- 885 35:114;fi
+/Applications/Blender.app/Contents/MacOS/Blender -b --factory-startup "${FILE:-work/scene.blend}" -t 5 --python-exit-code 1 --python src/clay.py -- "$@" > "work/${OUT:-clay}.log" 2>&1 || { tail -15 "work/${OUT:-clay}.log";exit 1; }
+tail -10 "work/${OUT:-clay}.log"

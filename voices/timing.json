@@ -1,0 +1,299 @@
+[
+  {
+    "id": 1,
+    "start": 0.85,
+    "end": 2.8089166666666667,
+    "speaker": "girl",
+    "text": "Бабушка так любит море!",
+    "start_sample": 40800,
+    "end_sample": 134828,
+    "words": [
+      {
+        "text": "Бабушка",
+        "start": 0.93,
+        "end": 1.56
+      },
+      {
+        "text": "так",
+        "start": 1.61,
+        "end": 1.88
+      },
+      {
+        "text": "любит",
+        "start": 1.88,
+        "end": 2.28
+      },
+      {
+        "text": "море",
+        "start": 2.28,
+        "end": 2.73
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "start": 3.85,
+    "end": 5.121854166666667,
+    "speaker": "boy",
+    "text": "А можно я?",
+    "start_sample": 184800,
+    "end_sample": 245849,
+    "words": [
+      {
+        "text": "А",
+        "start": 4.02,
+        "end": 4.12
+      },
+      {
+        "text": "можно",
+        "start": 4.12,
+        "end": 4.6
+      },
+      {
+        "text": "я",
+        "start": 4.6,
+        "end": 4.8
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "start": 5.65,
+    "end": 7.083,
+    "speaker": "girl",
+    "text": "Только аккуратно.",
+    "start_sample": 271200,
+    "end_sample": 339984,
+    "words": [
+      {
+        "text": "Только",
+        "start": 5.69,
+        "end": 6.1
+      },
+      {
+        "text": "аккуратно",
+        "start": 6.18,
+        "end": 6.9
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "start": 8.96,
+    "end": 9.478145833333333,
+    "speaker": "boy",
+    "text": "Ой!",
+    "start_sample": 430080,
+    "end_sample": 454951,
+    "words": [
+      {
+        "text": "Ой",
+        "start": 8.99,
+        "end": 9.25
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "start": 9.77,
+    "end": 10.92,
+    "speaker": "girl",
+    "text": "Я же говорила!",
+    "start_sample": 468960,
+    "end_sample": 524160,
+    "words": [
+      {
+        "text": "Я",
+        "start": 9.82,
+        "end": 9.97
+      },
+      {
+        "text": "же",
+        "start": 9.97,
+        "end": 10.14
+      },
+      {
+        "text": "говорила",
+        "start": 10.14,
+        "end": 10.8
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "start": 11.7,
+    "end": 14.272875,
+    "speaker": "boy",
+    "text": "Прости. Я всё испортил.",
+    "start_sample": 561600,
+    "end_sample": 685098,
+    "words": [
+      {
+        "text": "Прости",
+        "start": 11.71,
+        "end": 12.21
+      },
+      {
+        "text": "Я",
+        "start": 12.94,
+        "end": 13.11
+      },
+      {
+        "text": "всё",
+        "start": 13.11,
+        "end": 13.32
+      },
+      {
+        "text": "испортил",
+        "start": 13.32,
+        "end": 14.05
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "start": 17.7,
+    "end": 18.4415,
+    "speaker": "girl",
+    "text": "Смотри!",
+    "start_sample": 849600,
+    "end_sample": 885192,
+    "words": [
+      {
+        "text": "Смотри",
+        "start": 17.75,
+        "end": 18.32
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "start": 23.45,
+    "end": 24.123125,
+    "speaker": "boy",
+    "text": "Кит!",
+    "start_sample": 1125600,
+    "end_sample": 1157910,
+    "words": [
+      {
+        "text": "Кит",
+        "start": 23.5,
+        "end": 23.85
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "start": 25.45,
+    "end": 27.85,
+    "speaker": "girl",
+    "text": "А можешь сделать ещё одну кляксу?",
+    "start_sample": 1221600,
+    "end_sample": 1336800,
+    "words": [
+      {
+        "text": "А",
+        "start": 25.52,
+        "end": 25.61
+      },
+      {
+        "text": "можешь",
+        "start": 25.61,
+        "end": 25.96
+      },
+      {
+        "text": "сделать",
+        "start": 25.96,
+        "end": 26.46
+      },
+      {
+        "text": "ещё",
+        "start": 26.55,
+        "end": 26.9
+      },
+      {
+        "text": "одну",
+        "start": 26.9,
+        "end": 27.14
+      },
+      {
+        "text": "кляксу",
+        "start": 27.14,
+        "end": 27.69
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "start": 29.7,
+    "end": 30.852354166666668,
+    "speaker": "boy",
+    "text": "Ещё одну?",
+    "start_sample": 1425600,
+    "end_sample": 1480913,
+    "words": [
+      {
+        "text": "Ещё",
+        "start": 29.75,
+        "end": 30.2
+      },
+      {
+        "text": "одну",
+        "start": 30.2,
+        "end": 30.63
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "start": 31.1,
+    "end": 31.5,
+    "speaker": "girl",
+    "text": "Да!",
+    "start_sample": 1492800,
+    "end_sample": 1512000,
+    "words": [
+      {
+        "text": "Да",
+        "start": 31.16,
+        "end": 31.43
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "start": 36.05,
+    "end": 37.57191666666667,
+    "speaker": "boy",
+    "text": "Это же мы с тобой!",
+    "start_sample": 1730400,
+    "end_sample": 1803452,
+    "words": [
+      {
+        "text": "Это",
+        "start": 36.23,
+        "end": 36.48
+      },
+      {
+        "text": "же",
+        "start": 36.48,
+        "end": 36.65
+      },
+      {
+        "text": "мы",
+        "start": 36.65,
+        "end": 36.81
+      },
+      {
+        "text": "с",
+        "start": 36.81,
+        "end": 36.92
+      },
+      {
+        "text": "тобой",
+        "start": 36.92,
+        "end": 37.42
+      }
+    ]
+  }
+]

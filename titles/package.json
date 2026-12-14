@@ -1,0 +1,10 @@
+{
+  "name": "another-one-titles", "version":"1.0.0", "private": true,
+  "description": "Original animation titles and process edit for Another One",
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "remotion": "4.0.549",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  }
+}

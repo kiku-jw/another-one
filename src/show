@@ -1,0 +1,8 @@
+#!/bin/zsh
+cd "${0:a:h:h}"
+mkdir -p work
+export PYTHONDONTWRITEBYTECODE=1
+/Applications/Blender.app/Contents/MacOS/Blender -b --factory-startup "${FILE:-work/scene.blend}" -t 6 --python-exit-code 1 --python src/rushes.py -- "$@" > "work/${OUT:-rushes}.log" 2>&1
+ret=$?
+tail -16 "work/${OUT:-rushes}.log"
+exit $ret

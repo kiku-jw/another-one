@@ -1,0 +1,7 @@
+* text=auto
+*.py text eol=lf
+*.tsx text eol=lf
+*.command text eol=lf
+*.flac binary
+*.jpg binary
+*.ttf binary
